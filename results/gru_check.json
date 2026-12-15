@@ -1,0 +1,143 @@
+{
+  "reproduction": {
+    "scenario": 38,
+    "seed": 4,
+    "max_abs_delta": 2.955414691863112e-07,
+    "top1_rerun": 0.2671744324970131,
+    "top1_stored": 0.2671744324970131
+  },
+  "grid": [
+    {
+      "scenario": 36,
+      "hidden": 64,
+      "lr": 0.001,
+      "val_loss": 1.5814534425735474,
+      "val_top1": 0.525089605734767,
+      "epochs_run": 30,
+      "early_stopped": true,
+      "final_train_loss": 1.3968345683992107,
+      "final_val_loss": 1.5953353643417358
+    },
+    {
+      "scenario": 36,
+      "hidden": 64,
+      "lr": 0.003,
+      "val_loss": 1.5678426027297974,
+      "val_top1": 0.543010752688172,
+      "epochs_run": 21,
+      "early_stopped": true,
+      "final_train_loss": 1.2411214325546172,
+      "final_val_loss": 1.6359494924545288
+    },
+    {
+      "scenario": 36,
+      "hidden": 128,
+      "lr": 0.001,
+      "val_loss": 1.5828588008880615,
+      "val_top1": 0.5403225806451613,
+      "epochs_run": 30,
+      "early_stopped": true,
+      "final_train_loss": 1.3664066173608629,
+      "final_val_loss": 1.6074631214141846
+    },
+    {
+      "scenario": 36,
+      "hidden": 128,
+      "lr": 0.003,
+      "val_loss": 1.5487751960754395,
+      "val_top1": 0.5439068100358423,
+      "epochs_run": 22,
+      "early_stopped": true,
+      "final_train_loss": 1.1809617673756976,
+      "final_val_loss": 1.6035687923431396
+    },
+    {
+      "scenario": 36,
+      "hidden": 256,
+      "lr": 0.001,
+      "val_loss": 1.5758986473083496,
+      "val_top1": 0.5439068100358423,
+      "epochs_run": 30,
+      "early_stopped": true,
+      "final_train_loss": 1.3351454004312,
+      "final_val_loss": 1.5988439321517944
+    },
+    {
+      "scenario": 36,
+      "hidden": 256,
+      "lr": 0.003,
+      "val_loss": 1.5640678405761719,
+      "val_top1": 0.5416666666666666,
+      "epochs_run": 17,
+      "early_stopped": true,
+      "final_train_loss": 1.2666008529608865,
+      "final_val_loss": 1.613553524017334
+    },
+    {
+      "scenario": 38,
+      "hidden": 64,
+      "lr": 0.001,
+      "val_loss": 2.5429129600524902,
+      "val_top1": 0.2789725209080048,
+      "epochs_run": 19,
+      "early_stopped": true,
+      "final_train_loss": 2.0622766838482285,
+      "final_val_loss": 2.581589698791504
+    },
+    {
+      "scenario": 38,
+      "hidden": 64,
+      "lr": 0.003,
+      "val_loss": 2.5427749156951904,
+      "val_top1": 0.26583034647550774,
+      "epochs_run": 13,
+      "early_stopped": true,
+      "final_train_loss": 1.8482837620032162,
+      "final_val_loss": 2.7418365478515625
+    },
+    {
+      "scenario": 38,
+      "hidden": 128,
+      "lr": 0.001,
+      "val_loss": 2.549569606781006,
+      "val_top1": 0.2801672640382318,
+      "epochs_run": 17,
+      "early_stopped": true,
+      "final_train_loss": 2.056918686110527,
+      "final_val_loss": 2.6393778324127197
+    },
+    {
+      "scenario": 38,
+      "hidden": 128,
+      "lr": 0.003,
+      "val_loss": 2.5880706310272217,
+      "val_top1": 0.28823178016726403,
+      "epochs_run": 12,
+      "early_stopped": true,
+      "final_train_loss": 1.85411567410464,
+      "final_val_loss": 2.8342652320861816
+    },
+    {
+      "scenario": 38,
+      "hidden": 256,
+      "lr": 0.001,
+      "val_loss": 2.5231869220733643,
+      "val_top1": 0.29958183990442055,
+      "epochs_run": 15,
+      "early_stopped": true,
+      "final_train_loss": 2.0489856160364575,
+      "final_val_loss": 2.6363461017608643
+    },
+    {
+      "scenario": 38,
+      "hidden": 256,
+      "lr": 0.003,
+      "val_loss": 2.5378639698028564,
+      "val_top1": 0.2909199522102748,
+      "epochs_run": 11,
+      "early_stopped": true,
+      "final_train_loss": 1.8583880362809366,
+      "final_val_loss": 2.6853325366973877
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\begin{document}
+\begin{tikzpicture}[node distance=3.2mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\scriptsize,
+              text width=208pt, minimum height=6.5mm, fill=gray!8},
+  arr/.style={-{Stealth[length=2mm]}, thick}]
+\node[box] (n0) {Time-ordered measurements, grouped into driving sequences};
+\node[box, below=of n0] (n1) {Causal features: inputs use samples up to $t$ only; checked by corrupting all data after a cut point};
+\node[box, below=of n1] (n2) {Split by sequence: whole drives go to train, validation, or test (no sample-level split)};
+\node[box, below=of n2] (n3) {Fit learned models; tune only on validation data; keep persistence as the zero-cost reference};
+\node[box, below=of n3] (n4) {Evaluate at every prediction horizon $H$, not only one sample ahead};
+\node[box, below=of n4] (n5) {Report the paired margin over persistence, per scenario and pooled, with confidence intervals and significance tests};
+\draw[arr] (n0) -- (n1);
+\draw[arr] (n1) -- (n2);
+\draw[arr] (n2) -- (n3);
+\draw[arr] (n3) -- (n4);
+\draw[arr] (n4) -- (n5);
+\end{tikzpicture}
+\end{document}

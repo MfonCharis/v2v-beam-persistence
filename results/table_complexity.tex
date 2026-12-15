@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\caption{Measured model size and inference cost on one CPU thread, 4649 test samples of 66 features. Size is given in the natural unit of each model family (learnable weights, tree nodes, or table entries); latency is the median per-sample cost of the scoring call.}
+\label{tab:complexity}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrll@{}}
+\toprule
+Model & Size & Unit & Latency ($\mu$s) \\
+\midrule
+Persistence & 0 & n/a & 3.8 \\
+AoA LUT & 46{,}080 & table & 0.4 \\
+MLP, flat 256-way & 148{,}736 & weights & 4.2 \\
+RF, fact.\ residual & 1{,}154{,}266 & tree nodes & 46.3 \\
+MLP, fact.\ residual & 100{,}676 & weights & 10.7 \\
+GRU, fact.\ residual & 306{,}820 & weights & 44.8 \\
+\bottomrule
+\end{tabular}
+\end{table}

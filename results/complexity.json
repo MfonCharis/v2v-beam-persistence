@@ -1,0 +1,43 @@
+{
+  "n_test": 4649,
+  "n_features": 66,
+  "platform": "win32, numpy inference on CPU",
+  "rows": [
+    {
+      "model": "Persistence",
+      "params": 0,
+      "kind": "rule",
+      "latency_ms": 0.003817509140749798
+    },
+    {
+      "model": "AoA LUT",
+      "params": 46080,
+      "kind": "table",
+      "latency_ms": 0.0004358571744929606
+    },
+    {
+      "model": "Random forest (residual)",
+      "params": 1154266,
+      "kind": "nodes",
+      "latency_ms": 0.0463084104088233
+    },
+    {
+      "model": "MLP single task",
+      "params": 148736,
+      "kind": "weights",
+      "latency_ms": 0.004152032696644185
+    },
+    {
+      "model": "MTL factorised (ours)",
+      "params": 100676,
+      "kind": "weights",
+      "latency_ms": 0.010749817163696294
+    },
+    {
+      "model": "GRU factorised",
+      "params": 306820,
+      "kind": "weights",
+      "latency_ms": 0.04484876317656095
+    }
+  ]
+}

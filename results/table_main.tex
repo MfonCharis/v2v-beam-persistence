@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\caption{Next-beam prediction at a $1.0$\,s horizon ($H=10$ samples at 10\,Hz) on DeepSense~6G V2V scenarios 36--39, split by sequence, mean\,$\pm$\,95\% CI over five seeds and four scenarios. $\eta_5$ is given as bounds because the index files report only the strongest and weakest beam power on each face (Sec.~\ref{sec:phy}). Bold marks the highest top-1.}
+\label{tab:main}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model & Top~1 (\%) & Top~3 (\%) & Top~5 (\%) & Face (\%) & $\eta_5$ (\%) & ECE \\
+\midrule
+Persistence & 41.2\,$\pm$\,1.7 & 71.9\,$\pm$\,2.3 & 80.3\,$\pm$\,2.1 & 97.0\,$\pm$\,0.9 & [86.4, 99.3] & 0.000 \\
+Markov offset & 41.2\,$\pm$\,1.7 & 71.9\,$\pm$\,2.2 & 80.2\,$\pm$\,1.9 & 97.0\,$\pm$\,0.9 & [86.2, 99.3] & 0.061 \\
+AoA LUT & 28.3\,$\pm$\,0.9 & 54.3\,$\pm$\,1.0 & 64.6\,$\pm$\,1.7 & 83.9\,$\pm$\,2.0 & [73.8, 95.9] & 0.080 \\
+kNN & 33.9\,$\pm$\,1.3 & 61.8\,$\pm$\,1.3 & 68.0\,$\pm$\,1.2 & 97.0\,$\pm$\,0.7 & [77.0, 99.8] & 0.185 \\
+RF, flat 256-way & 40.0\,$\pm$\,1.0 & 72.3\,$\pm$\,1.5 & 80.0\,$\pm$\,1.5 & 96.8\,$\pm$\,0.9 & [86.3, 99.8] & 0.047 \\
+MLP, flat 256-way & 37.4\,$\pm$\,2.1 & 69.1\,$\pm$\,2.4 & 78.3\,$\pm$\,2.1 & 96.5\,$\pm$\,0.6 & [85.0, 99.6] & 0.068 \\
+\textbf{RF, fact.\ residual} & \textbf{41.8\,$\pm$\,0.9} & 74.1\,$\pm$\,1.8 & 82.2\,$\pm$\,1.8 & 97.4\,$\pm$\,0.7 & [87.8, 99.7] & 0.046 \\
+MLP, fact.\ residual & 40.7\,$\pm$\,1.5 & 72.0\,$\pm$\,1.5 & 80.2\,$\pm$\,1.6 & 97.0\,$\pm$\,0.9 & [86.3, 99.5] & 0.051 \\
+GRU, fact.\ residual & 40.5\,$\pm$\,1.6 & 72.1\,$\pm$\,1.6 & 80.2\,$\pm$\,1.5 & 96.9\,$\pm$\,0.8 & [86.3, 99.5] & 0.051 \\
+\bottomrule
+\end{tabular}
+\end{table*}

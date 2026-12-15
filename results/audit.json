@@ -1,0 +1,202 @@
+[
+  {
+    "scenario": 36,
+    "rows": 24799,
+    "n_sequences": 124,
+    "seq_len_min": 199,
+    "seq_len_max": 200,
+    "seq_len_median": 200.0,
+    "overall_beam_min": 1,
+    "overall_beam_max": 255,
+    "label_algebra_match": 1.0,
+    "label_algebra_n": 24799,
+    "in_array_beam_min": 0.0,
+    "in_array_beam_max": 63.0,
+    "array_usage_frac": [
+      0.5882,
+      0.0526,
+      0.3413,
+      0.0179
+    ],
+    "face_margin_db_median": 17.165794339050272,
+    "face_margin_db_p10": 1.86877913598636,
+    "face_margin_db_p90": 25.905538217742563,
+    "min_pwr_global_min": 8.11e-05,
+    "max_pwr_global_max": 1.050527096,
+    "best_array_dynrange_db_median": 21.015881046801162,
+    "unit1_gps_nan_frac": 0.0,
+    "unit1_lat_range": [
+      33.25635053,
+      33.42195333
+    ],
+    "unit1_lon_range": [
+      -111.9721252,
+      -111.8599155
+    ],
+    "unit2_gps_nan_frac": 0.0,
+    "unit2_lat_range": [
+      33.25633122,
+      33.42195886
+    ],
+    "unit2_lon_range": [
+      -111.9721488,
+      -111.8600374
+    ],
+    "range_m_median": 37.677974236955336,
+    "range_m_p05": 8.131910131390308,
+    "range_m_p95": 210.75777483265082,
+    "sample_dt_median_s": 0.099998,
+    "beam_change_rate": 0.3893459149931446,
+    "beam_jump_median": 0.0
+  },
+  {
+    "scenario": 37,
+    "rows": 30999,
+    "n_sequences": 155,
+    "seq_len_min": 199,
+    "seq_len_max": 200,
+    "seq_len_median": 200.0,
+    "overall_beam_min": 1,
+    "overall_beam_max": 255,
+    "label_algebra_match": 1.0,
+    "label_algebra_n": 30999,
+    "in_array_beam_min": 0.0,
+    "in_array_beam_max": 63.0,
+    "array_usage_frac": [
+      0.5118,
+      0.0562,
+      0.4305,
+      0.0015
+    ],
+    "face_margin_db_median": 17.622878380399882,
+    "face_margin_db_p10": 8.428348277882385,
+    "face_margin_db_p90": 22.75909524382179,
+    "min_pwr_global_min": 0.000843405,
+    "max_pwr_global_max": 1.335000515,
+    "best_array_dynrange_db_median": 22.498769055375412,
+    "unit1_gps_nan_frac": 0.0,
+    "unit1_lat_range": [
+      33.42120786,
+      33.49527251
+    ],
+    "unit1_lon_range": [
+      -112.0564013,
+      -111.9260623
+    ],
+    "unit2_gps_nan_frac": 0.0,
+    "unit2_lat_range": [
+      33.42120383,
+      33.49529865
+    ],
+    "unit2_lon_range": [
+      -112.0564034,
+      -111.9260451
+    ],
+    "range_m_median": 28.049879320067767,
+    "range_m_p05": 4.875726560453661,
+    "range_m_p95": 93.33911635758525,
+    "sample_dt_median_s": 0.099999,
+    "beam_change_rate": 0.4403187302406607,
+    "beam_jump_median": 0.0
+  },
+  {
+    "scenario": 38,
+    "rows": 35999,
+    "n_sequences": 180,
+    "seq_len_min": 199,
+    "seq_len_max": 200,
+    "seq_len_median": 200.0,
+    "overall_beam_min": 1,
+    "overall_beam_max": 255,
+    "label_algebra_match": 1.0,
+    "label_algebra_n": 35999,
+    "in_array_beam_min": 0.0,
+    "in_array_beam_max": 63.0,
+    "array_usage_frac": [
+      0.5841,
+      0.108,
+      0.2181,
+      0.0898
+    ],
+    "face_margin_db_median": 17.237522809149826,
+    "face_margin_db_p10": 3.955690409137445,
+    "face_margin_db_p90": 25.73863215556204,
+    "min_pwr_global_min": 0.000220922,
+    "max_pwr_global_max": 1.199713707,
+    "best_array_dynrange_db_median": 23.245757400035227,
+    "unit1_gps_nan_frac": 0.0,
+    "unit1_lat_range": [
+      33.39303152,
+      33.43472406
+    ],
+    "unit1_lon_range": [
+      -111.9306254,
+      -111.8999652
+    ],
+    "unit2_gps_nan_frac": 0.0,
+    "unit2_lat_range": [
+      33.39303271,
+      33.43473904
+    ],
+    "unit2_lon_range": [
+      -111.9305989,
+      -111.8999815
+    ],
+    "range_m_median": 23.252381698343637,
+    "range_m_p05": 7.217258181540254,
+    "range_m_p95": 67.66548439463196,
+    "sample_dt_median_s": 0.1,
+    "beam_change_rate": 0.4709983887993777,
+    "beam_jump_median": 0.0
+  },
+  {
+    "scenario": 39,
+    "rows": 20399,
+    "n_sequences": 102,
+    "seq_len_min": 199,
+    "seq_len_max": 200,
+    "seq_len_median": 200.0,
+    "overall_beam_min": 1,
+    "overall_beam_max": 253,
+    "label_algebra_match": 1.0,
+    "label_algebra_n": 20399,
+    "in_array_beam_min": 0.0,
+    "in_array_beam_max": 63.0,
+    "array_usage_frac": [
+      0.6336,
+      0.0423,
+      0.3163,
+      0.0078
+    ],
+    "face_margin_db_median": 19.01715153887062,
+    "face_margin_db_p10": 11.162668900900215,
+    "face_margin_db_p90": 26.728679865513627,
+    "min_pwr_global_min": 0.000252682,
+    "max_pwr_global_max": 1.205010056,
+    "best_array_dynrange_db_median": 24.994622796471297,
+    "unit1_gps_nan_frac": 0.0,
+    "unit1_lat_range": [
+      33.42118927,
+      33.45866003
+    ],
+    "unit1_lon_range": [
+      -112.0910487,
+      -111.9289339
+    ],
+    "unit2_gps_nan_frac": 0.0,
+    "unit2_lat_range": [
+      33.42118921,
+      33.4586608
+    ],
+    "unit2_lon_range": [
+      -112.0910579,
+      -111.9289318
+    ],
+    "range_m_median": 21.617143226697202,
+    "range_m_p05": 6.575187392663611,
+    "range_m_p95": 99.53883321957245,
+    "sample_dt_median_s": 0.095026,
+    "beam_change_rate": 0.4707814491616825,
+    "beam_jump_median": 0.0
+  }
+]

@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\caption{Settings of the learned models, read from the released code. Only the GRU was tuned, on validation data (Sec.~\ref{sec:dataset}).}
+\label{tab:hyper}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{3pt}
+\footnotesize
+\begin{tabular}{@{}p{0.24\linewidth}p{0.34\linewidth}p{0.34\linewidth}@{}}
+\toprule
+Model & Architecture & Training \\
+\midrule
+kNN & $k=15$, distance-weighted & n/a \\
+RF, flat 256-way & 200 trees, min.\ leaf 2 & n/a \\
+RF, fact.\ residual & face: 150 trees, min.\ leaf 2; offset: 200 trees, min.\ leaf 2 & n/a \\
+MLP, flat 256-way & 2 layers $\times$ 256, dropout 0.1 & Adam, lr $10^{-3}$, weight decay $10^{-4}$, batch 256, $\le$40 epochs, early stop \\
+MLP, fact.\ residual & 2 layers $\times$ 256, dropout 0.1 & Adam, lr $10^{-3}$, weight decay $10^{-4}$, batch 256, $\le$40 epochs, early stop \\
+GRU, fact.\ residual & GRU hidden 256, trunk 256 & as above, lr $3\times10^{-3}$ (tuned) \\
+\bottomrule
+\end{tabular}
+\end{table}

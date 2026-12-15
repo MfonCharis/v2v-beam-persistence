@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\caption{Feature-group ablation of the residual random forest at the $1.0$\,s horizon, mean\,$\pm$\,95\% CI over five seeds and four scenarios. Bold marks the highest top-1.}
+\label{tab:ablation}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Feature group & \# feat. & Top~1 (\%) & Top~5 (\%) & Face (\%) \\
+\midrule
+Geometry (GPS) & 20 & 37.3\,$\pm$\,0.8 & 78.2\,$\pm$\,2.4 & 93.6\,$\pm$\,1.6 \\
+Beam history & 37 & 41.6\,$\pm$\,0.7 & 80.5\,$\pm$\,2.0 & 97.3\,$\pm$\,0.9 \\
+Per-face power & 9 & 38.7\,$\pm$\,1.5 & 77.1\,$\pm$\,1.9 & 96.4\,$\pm$\,0.8 \\
+Geometry + history & 57 & 41.1\,$\pm$\,1.2 & 82.1\,$\pm$\,1.7 & 97.4\,$\pm$\,0.9 \\
+History + power & 46 & 41.5\,$\pm$\,1.1 & 81.1\,$\pm$\,2.1 & 97.4\,$\pm$\,0.9 \\
+All features & 66 & \textbf{41.8\,$\pm$\,0.9} & 82.2\,$\pm$\,1.8 & 97.4\,$\pm$\,0.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

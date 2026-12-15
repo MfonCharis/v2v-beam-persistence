@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\caption{Fraction of samples in outage, below a $10$\,dB (referenced) SNR threshold, at the $1.0$\,s horizon, given as bounds as in Sec.~\ref{sec:phy}.}
+\label{tab:outage}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Model & Outage @ $K{=}1$ (\%) & Outage @ $K{=}5$ (\%) \\
+\midrule
+Persistence & 6.3--56.8 & 6.3--20.6 \\
+AoA LUT & 16.6--70.9 & 9.8--35.1 \\
+RF, fact.\ residual & 6.2--56.2 & 5.9--18.8 \\
+MLP, fact.\ residual & 6.3--57.1 & 6.1--20.5 \\
+GRU, fact.\ residual & 6.5--57.3 & 6.2--20.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,10 @@
+{
+  "hidden": 256,
+  "lr": 0.003,
+  "criterion": "mean validation loss over the four scenarios, seed-0 split, 1.0 s horizon",
+  "rank_criterion_agrees": true,
+  "default": {
+    "hidden": 128,
+    "lr": 0.001
+  }
+}

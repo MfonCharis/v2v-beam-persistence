@@ -1,0 +1,36 @@
+Top-1 by horizon (mean over scenarios and seeds)
+model    AoA LUT  GRU factorised  MTL factorised (ours)  Markov offset  Persistence  Random forest (residual)
+horizon                                                                                                      
+1         0.3090          0.5736                 0.5667         0.5600       0.5600                    0.5773
+2         0.3058          0.5364                 0.5297         0.5245       0.5245                    0.5453
+5         0.2929          0.4706                 0.4682         0.4675       0.4675                    0.4882
+10        0.2834          0.4047                 0.4068         0.4123       0.4123                    0.4176
+20        0.2630          0.3478                 0.3487         0.3569       0.3569                    0.3512
+30        0.2555          0.3137                 0.3156         0.3215       0.3229                    0.3164
+
+margin of Random forest (residual) over persistence (pp):
+horizon
+1    +1.73
+2    +2.08
+5    +2.07
+10   +0.53
+20   -0.57
+30   -0.65
+
+margin of MTL factorised (ours) over persistence (pp):
+horizon
+1    +0.67
+2    +0.52
+5    +0.07
+10   -0.55
+20   -0.81
+30   -0.73
+
+margin of GRU factorised over persistence (pp):
+horizon
+1    +1.36
+2    +1.19
+5    +0.31
+10   -0.77
+20   -0.91
+30   -0.92

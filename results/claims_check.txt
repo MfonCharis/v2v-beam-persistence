@@ -1,0 +1,39 @@
+PASS  [Sec. res_main] nearest-neighbour classifier below persistence at 1.0 s
+PASS  [Sec. res_main] flat random forest below residual random forest at 1.0 s
+PASS  [Sec. res_main] flat random forest below persistence at 1.0 s
+PASS  [Sec. res_main] flat MLP below residual MLP at 1.0 s
+PASS  [Sec. res_main] flat MLP below persistence at 1.0 s
+PASS  [Protocol] supplementary analyses used the strongest learned model
+PASS  [Sec. res_horizon] strongest model beats persistence at the shortest horizon (CI excludes 0)
+PASS  [Sec. res_horizon] persistence beats the strongest model at the longest horizon (CI excludes 0)
+PASS  [Sec. res_horizon] residual random forest: margin at the longest horizon is no larger than at the shortest
+PASS  [Sec. res_horizon] residual MLP: margin at the longest horizon is no larger than at the shortest
+PASS  [Sec. res_horizon] residual GRU: margin at the longest horizon is no larger than at the shortest
+PASS  [Sec. res_horizon] residual MLP below the residual random forest at every horizon
+PASS  [Sec. res_horizon] residual GRU below the residual random forest at every horizon
+PASS  [Sec. res_horizon] GRU tuning effect at 1.0 s is not detectable (CI includes 0)
+PASS  [Sec. res_perscenario] horizon at which the strongest model's margin first reaches zero or below differs between scenarios
+PASS  [Sec. res_horizon] residual GRU beats persistence at the shortest horizon (CI excludes 0)
+PASS  [Sec. res_horizon] residual GRU is not better than persistence at 1.0 s in the five-seed main results (mean <= 0)
+PASS  [Sec. res_horizon] residual GRU is significantly below persistence at some horizon
+PASS  [Contributions] residual random forest more accurate than flat random forest at 1.0 s
+PASS  [Contributions] residual MLP more accurate than flat MLP at 1.0 s
+PASS  [Contributions] the strongest learned model uses the residual factorisation
+PASS  [Sec. res_cross] held out: strongest model within 1 point of persistence at top-1
+PASS  [Sec. res_cross] held out: strongest model ahead of persistence at top-5
+PASS  [Sec. res_cross] training on other drives does not reduce the margin on the held-out scenario
+PASS  [Sec. res_ablation] history alone beats geometry alone
+PASS  [Sec. res_ablation] history alone beats power alone
+PASS  [Sec. res_leak] random split inflates top-1 and top-5
+PASS  [Sec. res_signif] stratified margin changes sign across groups
+PASS  [Sec. discussion] no stratified interval excludes zero
+PASS  [Sec. res_data] margin increases at every step of training-set size
+PASS  [Sec. res_data] margin is still rising between the last two sizes
+PASS  [Sec. res_window] the shortest window is the worst
+PASS  [Sec. res_window] longer windows are within each other's CIs
+PASS  [Sec. res_conf] residual MLP: calibration gap below 10 points in every bin with at least 1000 samples
+PASS  [Sec. res_conf] residual random forest: calibration gap below 10 points in every bin with at least 1000 samples
+PASS  [Sec. res_conf] fixed-K: strongest model ahead of persistence below one crossover K and not ahead at or above it (single crossing)
+PASS  [Sec. res_conf] adaptive vs fixed at equal mean probes: worse below one target and better at or above it (single switch)
+PASS  [Sec. discussion] best beam unchanged between consecutive samples more than half the time in every scenario
+PASS  [Sec. res_complexity] residual MLP smaller than flat MLP

@@ -1,0 +1,17 @@
+\begin{table}[!t]
+\caption{Paired McNemar test of the residual random forest against persistence at the $1.0$\,s horizon, per scenario, on the test split of seed 0. $n_{10}$ counts samples where only the model is correct, $n_{01}$ samples where only persistence is.}
+\label{tab:mcnemar}
+\centering
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Scen. & Pers.\ (\%) & Model (\%) & $n_{10}$ & $n_{01}$ & $p$ \\
+\midrule
+S36 & 41.1 & 44.3 & 512 & 363 & $<$0.001 \\
+S37 & 48.3 & 49.8 & 594 & 506 & 0.009 \\
+S38 & 26.5 & 27.2 & 519 & 468 & 0.111 \\
+S39 & 46.8 & 43.7 & 452 & 572 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}
